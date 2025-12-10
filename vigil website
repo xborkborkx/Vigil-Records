@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Vibe Site</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo">My Vibe Site</h1>
+        <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to the Vibe</h2>
+        <p>A clean, minimal, aesthetic starter template.</p>
+        <button class="cta">Get Started</button>
+    </section>
+
+    <section id="about" class="section">
+        <h3>About</h3>
+        <p>
+            This is a simple starter template you can deploy on Vercel instantly.
+            Customize the text, colors, animations, and layout however you want.
+        </p>
+    </section>
+
+    <section id="gallery" class="section gallery">
+        <h3>Gallery</h3>
+        <div class="grid">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h3>Contact</h3>
+        <p>youremail@example.com</p>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 My Vibe Site</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
